@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#15120f" />
+    <meta name="description" content="Spinoble – csocsó a garázsban, játékszerverek a padláson." />
+    <link rel="icon" href="/spinoble.ico" />
+    <title>Spinoble</title>
+    <script type="module" crossorigin src="/assets/index-DPoaEOml.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-KZzxyG6Q.css">
+  </head>
+  <body>
+    <div id="lobby" class="page" hidden>
+      <div id="stage" aria-hidden="true"></div>
+      <p id="loading" class="loading" data-i18n="lobby.loading"></p>
+
+      <header class="topbar">
+        <h1 class="brand" data-i18n="site.title"></h1>
+        <div class="langs" role="group"></div>
+      </header>
+
+      <nav class="doors" aria-label="Spinoble">
+        <button type="button" data-hotspot="garage">
+          <strong data-i18n="hotspot.garage"></strong><span data-i18n="hotspot.garage.desc"></span>
+        </button>
+        <button type="button" data-hotspot="attic">
+          <strong data-i18n="hotspot.attic"></strong><span data-i18n="hotspot.attic.desc"></span>
+        </button>
+        <button type="button" data-hotspot="info">
+          <strong data-i18n="hotspot.info"></strong><span data-i18n="hotspot.info.desc"></span>
+        </button>
+      </nav>
+      <p class="hint" data-i18n="lobby.hint"></p>
+      <div id="tooltip" class="tooltip" hidden><strong></strong><span></span></div>
+
+      <dialog id="info" class="book">
+        <h2 data-i18n="info.title"></h2>
+        <p data-i18n="info.body"></p>
+        <form method="dialog"><button data-i18n="info.close"></button></form>
+      </dialog>
+    </div>
+
+    <main id="attic" class="page attic" hidden>
+      <div class="tape" data-i18n="attic.sign"></div>
+      <h1 data-i18n="attic.title"></h1>
+      <p data-i18n="attic.body"></p>
+      <a href="/" data-i18n="attic.back"></a>
+    </main>
+
+  </body>
+</html>
