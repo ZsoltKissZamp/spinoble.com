@@ -78,7 +78,7 @@ mozgás az egér/telefon dőlése szerint, és kattintható tárgyak.
 | Képkeret (opcionális) | megbillen | GitHub / mod ZIP |
 | Fogas sapkákkal (opcionális) | sapka meglendül | Discord / Twitch |
 
-Minden felugró szöveg sima HTML réteg a 3D vászon fölött (i18n-nel, hu/en/de) – nem 3D szöveg.
+Minden felugró szöveg sima HTML réteg a 3D vászon fölött (i18n-nel, hu/ro/en/de) – nem 3D szöveg.
 
 ### Hangulat
 - Meleg, esti fény: egy függőlámpa + a garázsajtó réséből kiszűrődő hideg-zöld csík (a „játék” iránya).
@@ -94,7 +94,7 @@ A régi React/Redux/Tailwind sablon és a Zomboid rész teljesen kikerült. Az �
 index.html               ← előszoba-réteg (felirat, nyelvváltó, 3 gomb, info-„könyv” <dialog>) + padlás oldal
 src/main.ts              ← útvonal (/ vagy /padlas), WebGL-ellenőrzés, gombok, akciók
 src/hotspots.ts          ← garage / attic / info → mit csinál (külső link, oldal, panel)
-src/i18n.ts              ← hu / en / de szövegek, böngészőnyelv + localStorage
+src/i18n.ts              ← hu / ro / en / de szövegek, böngészőnyelv + localStorage
 src/lobby/scene.ts       ← a 3D szoba egyszerű alakzatokból, kijelölés (raycaster), hover-animációk, kameralépés
 src/style.css
 public/.htaccess         ← SPA fallback Apache-nak

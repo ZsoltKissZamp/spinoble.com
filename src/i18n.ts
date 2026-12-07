@@ -1,4 +1,4 @@
-export const LANGS = ["hu", "en", "de"] as const;
+export const LANGS = ["hu", "ro", "en", "de"] as const;
 export type Lang = (typeof LANGS)[number];
 
 const hu = {
@@ -23,6 +23,27 @@ const hu = {
 } as const;
 
 export type Key = keyof typeof hu;
+
+const ro: Record<Key, string> = {
+  "site.title": "Spinoble",
+  "lobby.hint": "Dă clic pe ușa garajului, pe scara podului sau pe bibliotecă.",
+  "lobby.loading": "Se încarcă holul…",
+  "hotspot.garage": "Garaj",
+  "hotspot.garage.desc": "Fotbal de masă – Fussball Simulator",
+  "hotspot.attic": "Pod",
+  "hotspot.attic.desc": "Servere de jocuri – în lucru",
+  "hotspot.info": "Informații",
+  "hotspot.info.desc": "Ce este acest loc?",
+  "attic.sign": "ÎN LUCRU",
+  "attic.title": "Pod",
+  "attic.body": "Aici vor fi informațiile despre serverele de jocuri. Deocamdată podul este în lucru.",
+  "attic.back": "Înapoi în hol",
+  "info.title": "Informații",
+  "info.body":
+    "Spinoble este un spațiu de joacă comunitar. Jos, în garaj, jucăm fotbal de masă în Fussball Simulator; sus, în pod, se construiesc serverele de jocuri.",
+  "info.close": "Închide",
+  "lang.label": "Limbă",
+};
 
 const en: Record<Key, string> = {
   "site.title": "Spinoble",
@@ -66,7 +87,7 @@ const de: Record<Key, string> = {
   "lang.label": "Sprache",
 };
 
-export const DICTS: Record<Lang, Record<Key, string>> = { hu, en, de };
+export const DICTS: Record<Lang, Record<Key, string>> = { hu, ro, en, de };
 
 const STORAGE_KEY = "spinoble.lang.v1";
 

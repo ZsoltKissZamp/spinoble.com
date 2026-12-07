@@ -14,7 +14,8 @@ describe("i18n", () => {
   it("picks the stored, then the browser language, else Hungarian", () => {
     expect(detectLang("de", ["en-US"])).toBe("de");
     expect(detectLang(null, ["fr-FR", "en-GB"])).toBe("en");
-    expect(detectLang("xx", ["ro"])).toBe("hu");
+    expect(detectLang(null, ["ro-RO"])).toBe("ro");
+    expect(detectLang("xx", ["fr"])).toBe("hu");
   });
 });
 
